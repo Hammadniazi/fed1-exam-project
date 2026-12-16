@@ -5,7 +5,6 @@ This is a vanilla website that displays a list of items fetched from an API.
 <!-- You must replace these links -->
 
 - [Brief](https://lms.noroff.no/mod/folder/view.php?id=121394)
-- [Login details](Email:muhkha02881@stud.noroff.no)(Passward:Noroff@125)
 - [Production deploy](https://exam-project-1sty.netlify.app/)
 - [Deployment CI](https://app.netlify.com/projects/exam-project-1sty/deploys)
 - [Github Link](https://github.com/Hammadniazi/fed1-exam-project)
